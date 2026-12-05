@@ -1,0 +1,54 @@
+
+
+Join: https://teams.microsoft.com/meet/439194355838813?p=l58MT6cdtABCmEvBei
+Meeting ID: 439 194 355 838 813
+Passcode: xh6i5kd7
+
+https://amanprojects.github.io/TWTAI-Batch4/
+
+git config --global user.name "sreeraj-writer"
+
+git config --global user.email "writerraj96@gmail.com"
+
+Enter this in git bash
+Clone the Training Repo
+cd ~/Documents
+git clone https://github.com/AmanProjects/TWTAI-Batch4.git
+cd TWTAI-Batch4
+
+Github
+writerraj96@gmail.com
+Topofthepops@BBC@VOA@dokkenfan87
+sreeraj-writer
+
+Gitbash
+
+cd ~/Documents/TWTAI-Batch4
+
+DevikavachamRaksha@78#$%%
+
+
+writerraj96
+KanipakkanGaneshaSharanam@006#$%%
+
+sreev7009@gmail.com
+INCknatakapattikal@thotti69%%
+
+CURSOR
+sreev7009
+NamoVasudevaya@609#$%%
+
+winget upgrade Anthropic.ClaudeCode
+
+id.atlassian.com
+sreev7009@gmail.com
+SreePadmanabhaRaksha@51#$$%
+
+Claudeplugin: /plugin install skill-creator@claude-plugins-official
+
+/plugin marketplace add AmanProjects/twtai-skill
+
+/plugin marketplace add https://github.com/AmanProjects/twtai-skill.git 
+
+
+https://github.com/AmanProjects/twtai-skill

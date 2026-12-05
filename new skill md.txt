@@ -1,0 +1,14 @@
+---
+name: check-api-doc
+description: Review API endpoint documentation for required sections and report gaps in a markdown table. Use when checking API doc completeness.
+---
+
+
+---
+name: check-api-doc
+description: Review API endpoint documentation for required sections and report gaps in a markdown table. Use when checking API doc completeness.
+
+
+
+
+---

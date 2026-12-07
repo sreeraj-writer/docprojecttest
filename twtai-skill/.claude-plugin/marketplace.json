@@ -1,11 +1,11 @@
 {
-  "name": "twtai",
+  "name": "docprojecttest",
   "owner": {
-    "name": "Aman Talwar"
+    "name": "Sreeraj"
   },
   "metadata": {
     "description": "Reference marketplace for the AI-Powered Documentation Mastery program — documentation skills, an agent, hooks, MCP servers, and a Markdown language server.",
-    "version": "1.3.0"
+    "version": "1.0.0"
   },
   "plugins": [
     {
